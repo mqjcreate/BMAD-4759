@@ -1,13 +1,13 @@
 {
   "site": {
-    "name": "Minimal Starter",
-    "tagline": "Your Creative Canvas",
-    "description": "A clean, minimal starter template providing the perfect foundation for your next project. Built with modern tools and ready for your creativity.",
+    "name": "BMAD Method",
+    "tagline": "Baseline-Model-Analyze-Decide: The Framework for Better Decisions",
+    "description": "Master the BMAD method - a systematic approach to problem-solving used by engineers, researchers, and product teams worldwide. Learn the four phases with humor and clarity.",
     "ogImage": "/og-image.png",
     "twitterHandle": "",
     "contact": {
-      "email": "contact@example.com",
-      "company": "Your Company",
+      "email": "contact@bmadmethod.com",
+      "company": "BMAD Framework",
       "address": ""
     },
     "legal": {

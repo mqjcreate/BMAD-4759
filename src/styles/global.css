@@ -1,5 +1,6 @@
 @import "tailwindcss";
 @import "tw-animate-css";
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400;700;800&family=Inter:wght@400;500;600&family=Space+Grotesk:wght@600&display=swap');
 
 :root {
   --radius: 1rem;
@@ -44,51 +45,65 @@
   --sidebar-accent-foreground: oklch(0.3 0.03 95);
   --sidebar-border: oklch(0.9 0.01 95);
   --sidebar-ring: oklch(0.6 0.12 190);
+
+  --neon-lime: #D8FF3E;
+  --neon-lime-glow: #B6FF00;
+  --neon-text: #0A0A0A;
+  --mint-accent: #6FD1A3;
+  --deep-blue-accent: #173F8B;
+  --icon-accent: #E6FF4D;
 }
 
 :root[data-theme="dark"] {
-  --radius: 1rem;
-  --background: oklch(0.17 0.015 95);
-  --foreground: oklch(0.92 0.02 95);
+  --radius: 0.875rem;
+  --background: #0B0C0D;
+  --foreground: #F2F2F3;
 
-  --card: oklch(0.2 0.018 95);
-  --card-foreground: oklch(0.92 0.02 95);
+  --card: #111214;
+  --card-foreground: #F2F2F3;
 
-  --popover: oklch(0.2 0.018 95);
-  --popover-foreground: oklch(0.92 0.02 95);
+  --popover: #16181A;
+  --popover-foreground: #F2F2F3;
 
-  --primary: oklch(0.72 0.12 190);
-  --primary-foreground: oklch(0.16 0.015 95);
+  --primary: #D8FF3E;
+  --primary-foreground: #0A0A0A;
 
-  --secondary: oklch(0.28 0.015 150);
-  --secondary-foreground: oklch(0.88 0.02 95);
+  --secondary: #0E0E0F;
+  --secondary-foreground: #FFFFFF;
 
-  --muted: oklch(0.24 0.012 95);
-  --muted-foreground: oklch(0.7 0.015 95);
+  --muted: #16181A;
+  --muted-foreground: #8A8A90;
 
-  --accent: oklch(0.32 0.025 75);
-  --accent-foreground: oklch(0.9 0.02 95);
+  --accent: #D8FF3E;
+  --accent-foreground: #0A0A0A;
 
   --destructive: oklch(0.58 0.26 25);
-  --destructive-foreground: oklch(0.12 0.015 95);
-  --border: oklch(0.32 0.01 95);
-  --input: oklch(0.32 0.01 95);
-  --ring: oklch(0.72 0.12 190);
+  --destructive-foreground: #F2F2F3;
+  --border: #26282B;
+  --input: #111214;
+  --ring: #D8FF3E;
 
-  --chart-1: oklch(0.72 0.12 190);
-  --chart-2: oklch(0.66 0.1 125);
-  --chart-3: oklch(0.63 0.08 65);
-  --chart-4: oklch(0.7 0.11 30);
-  --chart-5: oklch(0.64 0.1 310);
+  --chart-1: #D8FF3E;
+  --chart-2: #6FD1A3;
+  --chart-3: #173F8B;
+  --chart-4: #E6FF4D;
+  --chart-5: #B6FF00;
 
-  --sidebar: oklch(0.2 0.018 95);
-  --sidebar-foreground: oklch(0.92 0.02 95);
-  --sidebar-primary: oklch(0.72 0.12 190);
-  --sidebar-primary-foreground: oklch(0.16 0.015 95);
-  --sidebar-accent: oklch(0.28 0.015 150);
-  --sidebar-accent-foreground: oklch(0.88 0.02 95);
-  --sidebar-border: oklch(0.32 0.01 95);
-  --sidebar-ring: oklch(0.72 0.12 190);
+  --sidebar: #111214;
+  --sidebar-foreground: #F2F2F3;
+  --sidebar-primary: #D8FF3E;
+  --sidebar-primary-foreground: #0A0A0A;
+  --sidebar-accent: #16181A;
+  --sidebar-accent-foreground: #B3B3B8;
+  --sidebar-border: #26282B;
+  --sidebar-ring: #D8FF3E;
+
+  --neon-lime: #D8FF3E;
+  --neon-lime-glow: #B6FF00;
+  --neon-text: #0A0A0A;
+  --mint-accent: #6FD1A3;
+  --deep-blue-accent: #173F8B;
+  --icon-accent: #E6FF4D;
 }
 
 /* Map CSS variables to Tailwind color tokens and radii */
@@ -139,11 +154,56 @@
   html,
   body {
     height: 100%;
+    font-family: 'Inter', sans-serif;
   }
 
   body {
     @apply bg-background text-foreground antialiased;
   }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Manrope', sans-serif;
+    font-weight: 700;
+    letter-spacing: -0.02em;
+  }
+
+  h1 {
+    font-weight: 800;
+    line-height: 1;
+  }
+
+  .font-display {
+    font-family: 'Manrope', sans-serif;
+  }
+
+  .font-body {
+    font-family: 'Inter', sans-serif;
+  }
+
+  .font-mono {
+    font-family: 'Space Grotesk', monospace;
+  }
+}
+
+.neon-glow {
+  box-shadow: 0 0 30px rgba(182, 255, 0, 0.4),
+              0 0 60px rgba(182, 255, 0, 0.2);
+}
+
+.neon-text-glow {
+  text-shadow: 0 0 20px rgba(182, 255, 0, 0.6),
+               0 0 40px rgba(182, 255, 0, 0.3);
+}
+
+.pill {
+  border-radius: 9999px;
+}
+
+.gradient-headline {
+  background: linear-gradient(180deg, #F4F4F4 0%, #C9C9C9 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
 }
 
 /* Utility classes */
